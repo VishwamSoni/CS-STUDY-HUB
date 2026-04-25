@@ -1,0 +1,35 @@
+body {
+  background-color: #0a0f24; /* deep navy */
+  color: #ffd700; /* gold */
+  font-family: Arial, sans-serif;
+  text-align: center;
+  margin: 0;
+  padding: 20px;
+}
+
+h1, h2, h3 {
+  margin: 10px 0;
+}
+
+a {
+  color: #00c8ff;
+  text-decoration: none;
+}
+
+a:hover {
+  text-decoration: underline;
+}
+
+section {
+  margin: 20px auto;
+  max-width: 600px;
+  background: #111633;
+  padding: 15px;
+  border-radius: 8px;
+}
+
+#quote {
+  font-style: italic;
+  margin: 15px 0;
+  color: #00c8ff; /* bright accent */
+}
